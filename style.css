@@ -1,0 +1,147 @@
+
+
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+/* HERO */
+.container-hero{
+    width: 100%;
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(208, 209, 211, 0.318),rgba(197, 200, 206, 0.7));
+    background: url(https://images.pexels.com/photos/34540138/pexels-photo-34540138.jpeg);
+
+  background-size:cover;
+  background-position:center;
+  padding:10px 50px;
+  
+}
+
+.container-hero h1{
+  text-align:center;
+  font-size:48px;
+  font-weight:700;
+  color: black;
+}
+
+.container-hero p{
+  text-align:center;
+  margin-top:10px;
+  color:#080f26;
+}
+
+
+.container-app{
+  
+  max-width: 1200px;
+  background: linear-gradient(500deg,rgba(255, 0, 0, 0.235));
+  margin: 10px auto;
+  padding: 20px;
+  box-shadow: 10px 10px 10px rgb(147, 143, 150);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* FORM */
+.form{
+  padding:20px;
+  text-align: center;
+  color: #080f26;
+  font-weight: 800px;
+  font-size: 3pc;
+}
+
+.form h2{
+  margin-bottom:40px;
+}
+
+input,textarea{
+  width:100%;
+  padding:20px;
+  margin: 10px;
+  border:none;
+  border-radius:10px;
+  background:rgba(255,255,255,.2);
+  color:white;
+  
+  
+}
+
+input::placeholder,textarea::placeholder{
+  color:#e5e7eb;
+}
+
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg,#6366f1,#22d3ee);
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* PREVIEW */
+.display{
+  background:white;
+  color:#111827;
+  padding:40px;
+}
+
+.resume{
+  animation:animation 0.6s ease;
+}
+
+.resume h1{
+  font-size:32px;
+}
+
+.contact{
+  color:#6b7280;
+  margin-bottom:20px;
+}
+
+.section-title{
+  margin-top:20px;
+  font-weight:700;
+  color:#4f46e5;
+}
+
+ul{
+  padding-left:20px;
+}
+
+@keyframes animation{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+input:hover,textarea:hover{
+    background-color: #4f46e5;
+    transform: translateY(0.5s);
+    border: none;
+}
+input:active,textarea:active{
+    color: wheat;
+    background-color: antiquewhite;
+    border: 2px solid white;
+
+}
+@media(max-width: 900px) {
+    .container-app {
+        grid-template-columns: 1fr;
+    }
+}

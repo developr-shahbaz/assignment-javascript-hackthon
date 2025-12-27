@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+
+ </head>
+<body>
+
+<div class="container-hero">
+  <h1>Build a Resume That Gets You Hired</h1>
+  <p>Modern • Attractive • Professional</p>
+
+  <div class="container-app">
+
+    <div class="form">
+      <h2>Your Details</h2>
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="number" id="phone" placeholder="number">
+      <input type="text" id="address" placeholder="Location">
+      <textarea id="summary" placeholder="Professional Summary"></textarea>
+      <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+      <textarea id="education" placeholder="Education"></textarea>
+      <textarea id="experience" placeholder="Experience"></textarea>
+      <button onclick="generate()">Generate Resume</button>
+    </div>
+
+    
+    <div class="display">
+      <div class="resume">
+        <h1 id="rName">Your Name</h1>
+        <div class="contact" id="rContact">Email | Phone | Location</div>
+
+        <div class="section-title">Summary</div>
+        <p id="rSummary"></p>
+
+        <div class="section-title">Skills</div>
+        <ul id="rSkills"></ul>
+
+        <div class="section-title">Education</div>
+        <p id="rEducation"></p>
+
+        <div class="section-title">Experience</div>
+        <p id="rExperience"></p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+    </div>
+</div>
+
+
+        
+
+        
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
