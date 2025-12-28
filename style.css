@@ -24,7 +24,7 @@ body{
 
   background-size:cover;
   background-position:center;
-  padding:10px 50px;
+  padding:10px 0px;
   
 }
 
@@ -44,7 +44,7 @@ body{
 
 .container-app{
   
-  max-width: 1200px;
+  max-width: 1000px;
   background: linear-gradient(500deg,rgba(255, 0, 0, 0.235));
   margin: 10px auto;
   padding: 20px;
